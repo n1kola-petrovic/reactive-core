@@ -1,6 +1,6 @@
 # reactive-core
 
-A batteries-included core library and boilerplate for React Native + Expo apps. It bundles a Redux store with persistence, a theming + class-based styling system, and a set of cross-platform components (basic primitives, common UI, complex widgets) so you can ship screens fast without reassembling the same plumbing on every project.
+A React Native + Expo core library and boilerplate. It bundles a Redux store with persistence, a theming + class-based styling system, and a set of cross-platform components (basic primitives, common UI, complex widgets) so you can ship screens fast without reassembling the same plumbing on every project.
 
 > Status: not yet published to npm. Use it via a local path, a tarball, or by installing it directly from a git URL until a release is cut.
 
